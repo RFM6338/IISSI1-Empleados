@@ -1,4 +1,4 @@
---
+
 -- Autor: David Ruiz
 -- Fecha: Octubre de 2026
 -- Descripción: Script para crear la BD de Empleados
